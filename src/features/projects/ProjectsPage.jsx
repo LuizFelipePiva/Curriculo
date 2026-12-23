@@ -13,15 +13,37 @@ const projects = [
     technologies: ['React', 'Python', 'FlutterFlow', 'Firebase', 'RAG'],
     status: 'Experiência de estágio · 2026',
     variant: 'analytics',
+    link: 'https://github.com/LuizFelipePiva'
   },
   {
     number: '02',
     category: 'Acadêmico',
-    name: 'Plataforma para projetos freelancer',
+    name: 'WorkFlow - Plataforma para projetos freelancer',
     summary: 'Tema do trabalho de diplomação: uma plataforma web para gerenciamento de projetos e atividades freelancer.',
-    technologies: ['Trabalho de diplomação aprovado'],
+    technologies: ['Trabalho de diplomação aprovado', 'JavaScript', 'Node.js', 'React', 'MySQL', 'Express', 'Router', 'API Rest', 'Axios', 'JWT', 'Tailwind CSS', 'Router', ],
     status: 'Ciência da Computação · PUC Minas',
     variant: 'management',
+    link: 'https://github.com/LuizFelipePiva/Projeto-WorkFlow'
+  },
+  {
+    number: '03',
+    category: 'Acadêmico',
+    name: 'InsightFlow - Plataforma de avaliação escolar anônima',
+    summary: 'Plataforma de avaliação escolar anônima que permite que alunos e professores avaliem a estrutura da escola de forma segura, objetiva e totalmente confidencial.',
+    technologies: ['MySQL', 'VB.NET', 'JavaScript', 'HTML', 'CSS', 'Bootstrap', 'ASP.NET'],
+    status: 'Ciência da Computação · PUC Minas',
+    variant: 'management',
+    link: 'https://github.com/LuizFelipePiva/Projeto-InsightFlow'
+  },
+  {
+    number: '04',
+    category: 'Acadêmico',
+    name: 'API de Automação e Web Scraping',
+    summary: 'API REST que recebe credenciais via POST, realiza login automatizado em sistemas web e extrai dados de tabelas dinâmicas utilizando Puppeteer, salvando o retorno estruturado em JSON.',
+    technologies: ['JavaScript', 'Node.js', 'Puppeteer', 'Express', 'Router', 'API Rest'],
+    status: 'Desafio técnico · Web scraping',
+    variant: 'analytics',
+    link: 'https://github.com/LuizFelipePiva/Desafio-Tecnico'
   },
 ]
 
@@ -81,17 +103,20 @@ export default function ProjectsPage() {
       </div>
 
       <div className="project-gallery" aria-live="polite">
+
         {visibleProjects.map((project) => (
-          <article className="gallery-card" key={project.number}>
-            <ProjectPreview variant={project.variant} />
-            <div className="gallery-card-copy">
-              <p className="gallery-category">{project.category} <span>·</span> {project.number}</p>
-              <h2>{project.name}</h2>
-              <p className="gallery-summary">{project.summary}</p>
-              <div className="gallery-technologies">{project.technologies.map((technology) => <span key={technology}>{technology}</span>)}</div>
-              <div className="gallery-card-footer"><span>{project.status}</span><FiArrowUpRight aria-hidden="true" /></div>
-            </div>
-          </article>
+          <a href={project.link} key={project.number}>
+            <article className="gallery-card" key={project.number}>
+              <ProjectPreview variant={project.variant} />
+              <div className="gallery-card-copy">
+                <p className="gallery-category">{project.category} <span>·</span> {project.number}</p>
+                <h2>{project.name}</h2>
+                <p className="gallery-summary">{project.summary}</p>
+                <div className="gallery-technologies">{project.technologies.map((technology) => <span key={technology}>{technology}</span>)}</div>
+                <div className="gallery-card-footer"><span>{project.status}</span><FiArrowUpRight aria-hidden="true" /></div>
+              </div>
+            </article>
+          </a>
         ))}
       </div>
     </section>

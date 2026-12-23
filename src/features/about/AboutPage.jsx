@@ -25,7 +25,7 @@ export default function AboutPage() {
           <p>No PUCTEC, participo do desenvolvimento de MVPs para startups em frentes web, mobile e de recuperação aumentada por geração (RAG).</p>
 
           <div className="about-highlights" aria-label="Frentes de desenvolvimento">
-            <article><strong>Web</strong><span>React e Python</span></article>
+            <article><strong>Web</strong><span>React e JavaScript</span></article>
             <article><strong>Mobile</strong><span>FlutterFlow e Firebase</span></article>
             <article><strong>RAG</strong><span>Soluções com Python</span></article>
           </div>
@@ -42,7 +42,7 @@ export default function AboutPage() {
 
           <div className="about-contact">
             <h2>Contato</h2>
-            <p><FiMapPin aria-hidden="true" /> Poços de Caldas, Minas Gerais</p>
+            <p className="about-location"><FiMapPin aria-hidden="true" /> Poços de Caldas, Minas Gerais</p>
             <a href="mailto:luizfelipepiva@gmail.com"><FiMail aria-hidden="true" /> luizfelipepiva@gmail.com</a>
             <a href="tel:+5535992778901"><FiPhone aria-hidden="true" /> +55 35 9 9277-8901</a>
             <a href="https://github.com/LuizFelipePiva" target="_blank" rel="noreferrer"><FaGithub aria-hidden="true" /> github.com/LuizFelipePiva</a>

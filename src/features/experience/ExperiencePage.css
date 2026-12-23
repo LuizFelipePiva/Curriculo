@@ -1,0 +1,43 @@
+.experience-page .subpage-hero { max-width: 760px; }
+.experience-layout { display: grid; grid-template-columns: 1.05fr .95fr; gap: 68px; align-items: center; margin-top: 42px; }
+.experience-timeline { position: relative; display: grid; gap: 15px; padding-left: 24px; }
+.experience-timeline::before { position: absolute; top: 16px; bottom: 18px; left: 5px; width: 1px; background: linear-gradient(var(--purple), rgba(163,99,255,.15)); content: ''; }
+.experience-card { position: relative; padding: 20px 21px 18px; border: 1px solid rgba(195,188,255,.13); border-radius: 7px; background: linear-gradient(120deg, rgba(20,20,39,.96), rgba(12,13,26,.94)); box-shadow: 0 7px 22px rgba(0,0,0,.12); }
+.experience-node { position: absolute; top: 22px; left: -23px; width: 10px; height: 10px; border: 2px solid #c0a1ff; border-radius: 50%; background: #100e1d; box-shadow: 0 0 13px rgba(162,100,255,.65); }
+.experience-card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.experience-card-head h2 { margin: 0; color: #eeeafa; font: 700 16px 'Manrope', sans-serif; }
+.experience-card-head p { margin: 6px 0 0; color: #85849a; font-size: 12px; }
+.experience-card-head p span { color: #68677c; }
+.experience-card-head > svg { flex: 0 0 auto; color: #9870eb; font-size: 15px; }
+.experience-description { margin: 12px 0 13px; color: #a4a2b5; font-size: 14px; line-height: 1.65; }
+.experience-tags { display: flex; flex-wrap: wrap; gap: 5px; }
+.experience-tags span { padding: 5px 9px; border: 1px solid rgba(195,188,255,.12); border-radius: 4px; color: #a5a2ba; font-size: 11px; }
+.course-list { margin: 23px 0 0 24px; padding: 17px 19px; border: 1px solid rgba(195,188,255,.12); border-radius: 7px; background: rgba(16,16,31,.68); }
+.course-list h2 { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; color: #e2dced; font: 700 14px 'Manrope', sans-serif; }
+.course-list h2 svg { color: #a77aff; }
+.course-list ul { display: grid; gap: 9px; margin: 0; padding: 0; list-style: none; }
+.course-list li { padding-left: 13px; border-left: 2px solid rgba(163,99,255,.45); color: #a5a2b5; font-size: 12px; line-height: 1.55; }
+.experience-visual { position: relative; min-height: 365px; display: grid; place-items: center; }
+.experience-glow { position: absolute; z-index: -1; width: 66%; aspect-ratio: 1; border-radius: 50%; background: rgba(99,57,195,.21); filter: blur(55px); }
+.experience-code-card { width: min(390px, 92%); min-height: 245px; border: 1px solid rgba(157,122,243,.33); border-radius: 8px; background: #101222; box-shadow: 0 17px 45px rgba(0,0,0,.3); overflow: hidden; }
+.code-dots { height: 42px; border-bottom: 1px solid rgba(195,188,255,.1); display: flex; align-items: center; gap: 6px; padding: 0 15px; }
+.code-dots i { width: 6px; height: 6px; border-radius: 50%; background: #ff7b96; }.code-dots i:nth-child(2){background:#efc267}.code-dots i:nth-child(3){background:#66d7a4}
+.code-dots span { margin-left: 9px; color: #77758e; font: 11px ui-monospace, monospace; }
+.experience-code-card pre { margin: 0; padding: 23px 26px; color: #bbb8cf; font: 14px/1.9 ui-monospace, monospace; }
+.experience-code-card pre span { color: #bd83ff; }.experience-code-card pre b { color: #65d8d0; font-weight: 400; }
+.experience-chip { position: absolute; z-index: 1; min-width: 175px; padding: 13px 15px; border: 1px solid rgba(185,166,255,.2); border-radius: 6px; background: rgba(17,17,34,.94); box-shadow: 0 12px 30px rgba(0,0,0,.25); display: flex; align-items: center; gap: 11px; }
+.experience-chip > svg { color: #a97aff; font-size: 21px; }
+.experience-chip span { display: grid; gap: 4px; }.experience-chip b{color:#e0dcef;font:600 13px 'Manrope',sans-serif}.experience-chip small{color:#85839a;font-size:11px}
+.chip-delivery { top: 4px; right: 0; }.chip-layers { bottom: 4px; left: 0; }
+@media (max-width: 800px) {
+  .experience-layout { grid-template-columns: 1fr; gap: 18px; }
+  .experience-visual { min-height: 300px; }
+  .experience-code-card { width: min(390px, 85%); }
+}
+@media (max-width: 500px) {
+  .course-list { margin-left: 24px; padding: 14px; }
+  .experience-visual { min-height: 280px; }
+  .experience-code-card { width: 86%; min-height: 205px; }
+  .chip-delivery { right: -4px; }.chip-layers { left: -4px; }
+  .experience-chip { min-width: 145px; padding: 10px; }
+}

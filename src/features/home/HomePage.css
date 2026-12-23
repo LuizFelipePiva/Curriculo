@@ -1,0 +1,116 @@
+.home-page {
+  width: min(1210px, calc(100% - 64px));
+  min-height: calc(100vh - 144px);
+  margin: 0 auto;
+  padding: 46px 0 62px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 35px;
+}
+.home-copy { position: relative; z-index: 1; padding-bottom: 4px; }
+.home-eyebrow { margin: 0 0 14px; color: #c1a0ff; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; }
+.future-badge {
+  width: max-content;
+  margin-bottom: 24px;
+  padding: 9px 15px;
+  border: 1px solid rgba(160, 105, 255, .31);
+  border-radius: 999px;
+  background: rgba(96, 48, 166, .13);
+  box-shadow: 0 0 25px rgba(114, 55, 202, .13), inset 0 0 14px rgba(145, 90, 230, .06);
+  color: #b994ff;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.future-badge span { color: #6fd4e7; font-size: 15px; }
+.home-copy h1 {
+  margin: 0;
+  color: #f3f0ff;
+  font: 800 clamp(54px, 6vw, 82px)/1.08 'Manrope', sans-serif;
+  letter-spacing: -4px;
+}
+.home-copy h1 span {
+  color: #a855f7;
+  background: linear-gradient(95deg, #7165ff 4%, #a34df2 61%, #c24ff4 100%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.home-role { margin: 23px 0 0; color: #d7d4e4; font-size: clamp(18px, 2vw, 25px); }
+.typing-cursor { display: inline-block; height: 1em; margin-left: 4px; border-right: 2px solid #a34df2; vertical-align: -2px; animation: blink-cursor 1s steps(2, start) infinite; }
+@keyframes blink-cursor { to { visibility: hidden; } }
+.home-description { max-width: 525px; margin: 25px 0 27px; color: #9998ad; font-size: 16px; line-height: 1.8; }
+.home-location { display: flex; align-items: center; gap: 7px; margin: -12px 0 20px; color: #88869d; font-size: 12px; }
+.home-location svg { color: #a77aff; }
+.skill-pills { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 26px; padding: 0; list-style: none; }
+.skill-pills li {
+  padding: 9px 17px;
+  border: 1px solid rgba(196, 184, 255, .13);
+  border-radius: 999px;
+  background: rgba(255,255,255,.035);
+  color: #c3bfd5;
+  font-size: 12px;
+  transition: .2s ease;
+}
+.skill-pills li:hover { border-color: rgba(164, 93, 255, .65); background: rgba(122, 67, 196, .12); }
+.home-buttons { display: flex; gap: 13px; }
+.hero-button {
+  min-width: 168px;
+  height: 49px;
+  padding: 0 19px;
+  border: 1px solid rgba(190, 179, 255, .16);
+  border-radius: 8px;
+  background: rgba(5, 5, 15, .76);
+  color: #e6e3f2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: .2s ease;
+}
+.hero-button svg { font-size: 16px; }
+.hero-button:hover { border-color: rgba(171, 106, 255, .65); background: #111020; box-shadow: 0 0 22px rgba(130, 62, 226, .15); transform: translateY(-2px); }
+.hero-button-primary { border-color: rgba(158, 95, 255, .22); box-shadow: 0 0 22px rgba(130, 62, 226, .13); }
+.social-links { display: flex; gap: 15px; margin-top: 38px; }
+.social-links a {
+  width: 43px;
+  height: 43px;
+  border: 1px solid rgba(178, 165, 255, .15);
+  border-radius: 11px;
+  background: rgba(255,255,255,.025);
+  box-shadow: 0 0 18px rgba(107, 60, 193, .08);
+  color: #aaa7be;
+  display: grid;
+  place-items: center;
+  font-size: 19px;
+  text-decoration: none;
+  transition: .2s ease;
+}
+.social-links a:hover { border-color: #8957dc; color: #d1adff; transform: translateY(-3px); }
+.home-art { display: grid; place-items: center; min-width: 0; }
+.developer-illustration { width: min(100%, 560px); height: auto; overflow: visible; filter: drop-shadow(0 10px 40px rgba(78, 56, 184, .13)); }
+
+@media (max-width: 900px) {
+  .home-page { grid-template-columns: 1fr .9fr; gap: 12px; }
+  .home-copy h1 { font-size: clamp(48px, 7vw, 68px); }
+  .home-art { transform: scale(1.08); }
+}
+@media (max-width: 700px) {
+  .home-page { width: calc(100% - 40px); min-height: auto; grid-template-columns: 1fr; gap: 12px; padding: 54px 0 56px; }
+  .home-copy h1 { font-size: clamp(48px, 13vw, 68px); letter-spacing: -3px; }
+  .home-description { max-width: 460px; font-size: 15px; }
+  .home-art { width: min(100%, 470px); justify-self: center; margin: 3px 0 -7px; transform: none; }
+  .developer-illustration { width: 100%; }
+  .social-links { margin-top: 27px; }
+}
+@media (max-width: 420px) {
+  .home-buttons { gap: 9px; }
+  .hero-button { min-width: 0; flex: 1; padding: 0 12px; }
+  .skill-pills { gap: 7px; }
+  .skill-pills li { padding: 8px 12px; }
+}
